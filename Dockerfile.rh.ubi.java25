@@ -20,8 +20,8 @@ FROM redhat/ubi9-minimal
 LABEL name="Nexus Repository Manager" \
       maintainer="Sonatype <support@sonatype.com>" \
       vendor=Sonatype \
-      version="3.97.2-02" \
-      release="3.97.2" \
+      version="3.99.0-15" \
+      release="3.99.0" \
       url="https://sonatype.com" \
       summary="The Nexus Repository Manager server \
           with universal support for popular component formats." \
@@ -39,9 +39,9 @@ LABEL name="Nexus Repository Manager" \
       io.openshift.expose-services="8081:8081" \
       io.openshift.tags="Sonatype,Nexus,Repository Manager"
 
-ARG NEXUS_VERSION=3.97.2-02
+ARG NEXUS_VERSION=3.99.0-15
 ARG NEXUS_DOWNLOAD_URL=https://download.sonatype.com/nexus/3/sonatype-nexus-repository-${NEXUS_VERSION}-assembly.zip
-ARG NEXUS_DOWNLOAD_SHA256_HASH=9d20d1253e11320b707c53a0d548e4416e522cebd7fb070971b16713caa67ff1
+ARG NEXUS_DOWNLOAD_SHA256_HASH=d948a6a8c393cb87319186bacf54a5dfee7f0e2386fcee9ea1546a0ed3e3186e
 
 # configure nexus runtime
 ENV SONATYPE_DIR=/opt/sonatype
